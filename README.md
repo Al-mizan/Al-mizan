@@ -55,6 +55,6 @@ Final-year **Computer Science & Engineering** student (**CSE 51**) at Jahangirna
 ### GitHub Overview
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Al-mizan&show_icons=true&hide_border=true&bg_color=00000000&title_color=1F5A9C&icon_color=1F5A9C&text_color=4A5568&count_private=false" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Al-mizan&layout=compact&hide_border=true&bg_color=00000000&title_color=1F5A9C&text_color=4A5568&langs_count=6" alt="Top Languages" />
+  <img height="150" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img height="150" src="./assets/top-langs.svg" alt="Top Languages" />
 </p>
