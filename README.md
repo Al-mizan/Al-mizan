@@ -3,7 +3,7 @@
 Final-year **Computer Science & Engineering** student (**CSE 51**) at Jahangirnagar University (graduating **January 2027**), based in Dhaka, Bangladesh. I build bilingual (English/Bangla) AI systems, concurrent Go and TypeScript APIs, and cross-platform mobile apps—and I back claims with reproducible harnesses and honest measurements.
 
 - **Research:** First author, *From Skills to Threats: Cross-Lingual Skill Poisoning in LLM Agents* (Paper #180, IEEE CS BDC Symposium 2026)
-- **Currently:** Completing B.Sc. (CGPA `3.65+`, one semester left) · Preparing for **GSoC 2027** (`TypeScript`, `Python`, `Go`, `C++`)
+- **Currently:** Completing B.Sc. · Preparing for **GSoC 2027** (`TypeScript`, `Python`, `Go`, `C++`)
 - **Open to:** AI/LLM evaluation, backend/distributed systems, and full-stack/mobile engineering roles
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-al--mizan.github.io-142D4C?style=flat-square)](https://al-mizan.github.io/my-portfolio/)
